@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main(void)
+{
+  int Arduinounoreading=512;
+  int convertedvalue;
+  convertedvalue=Arduinounoreading*5.0/1023;
+  
+  printf("Final asked reading= %i\n",convertedvalue);
+  return 0;
+
+
+}
