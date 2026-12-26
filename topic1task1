@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main(void)
+{
+    printf("NAME:NOULOSHI GHOSH\n");
+    printf("--------------------\n");
+    printf("BRANCH:ELECTRICAL AND ELECTRONICS ENGINEERING\n");
+    printf("--------------------\n");
+    printf("COLLEGE:SRM UNIVERSITY OF SCIENCE AND TECHNOLOGY,KATTANKULATHUR\n");
+    printf("--------------------\n");
+    return 0;
+    
+
+}
