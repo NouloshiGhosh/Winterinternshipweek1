@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(void)
+{
+  int Rollnumber = 17;
+  float Marks = 82.5;
+  char Grade ='B'; 
+  
+  printf("Rollnumber : %i\n",Rollnumber);
+  printf("Marks : %g\n",Marks);
+  printf("Grade : %c\n",Grade);
+  
+  return(0);
+
+}
