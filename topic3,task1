@@ -1,0 +1,19 @@
+#include<stdio.h>
+int main(void)
+{
+    float length=7.5;
+    float width=4;
+    float perimeter;
+    perimeter=(length+width+length+width);
+    float area;
+
+    area=width*length;
+
+    printf("Area = %f\n",area);
+    printf("perimeter=%f\n",perimeter);
+    return 0;
+
+
+
+}
+
