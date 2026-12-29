@@ -1,0 +1,23 @@
+#include<stdio.h>
+int main(void)
+{
+    int a,b,c,sum;
+
+    printf("Please type a the first digit of your 3 digit number:\n");
+    scanf("%i",&a);
+    printf("Please type a the second digit of your 3 digit number:\n");
+
+    scanf("%i",&b);
+    printf("Please type a the third digit of your 3 digit number:\n");
+    scanf("%i",&c);
+    printf("Your final 3 digit number is:%i%i%i\n",a,b,c);
+    sum=a+b+c;
+    printf("your sum is:%i",sum);
+    printf("Your inverted value of the 3 digit number is:%i%i%i \n",c,b,a);
+
+    return 0;
+
+
+
+
+}
