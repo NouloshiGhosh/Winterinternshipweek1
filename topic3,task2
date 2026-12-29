@@ -2,10 +2,10 @@
 int main(void)
 {
   int Arduinounoreading=512;
-  int convertedvalue;
+  double convertedvalue;
   convertedvalue=Arduinounoreading*5.0/1023;
   
-  printf("Final asked reading= %i\n",convertedvalue);
+  printf("%.2f",convertedvalue);
   return 0;
 
 
