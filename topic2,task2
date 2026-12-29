@@ -1,3 +1,4 @@
+
 #include<stdio.h>
 int main(void)
 {
@@ -5,7 +6,7 @@ int main(void)
     int reading=512;
     float reading2=2.50;
 
-    printf("Sensor %i : Reading %i,%g V \n"sensor,reading,reading2);
+    printf("Sensor %i : Reading %i,%g V \n",sensor,reading,reading2);
     return(0);
 
 
