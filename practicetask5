@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main(void)
+{
+    float units,cost,finalcost;
+
+    printf("Please enter the nimber of units utilised:");
+    scanf("%f",&units);
+    if (units==100)
+       cost=units*2;
+    if(units==300)
+       cost=units*4;
+    if(units>300)
+       cost=units*6;
+    finalcost=cost+50.80;
+    printf("The final cost is%f\n",finalcost);
+    return 0;
+
+}
