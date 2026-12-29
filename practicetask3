@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main(void)
+{
+ float V,I,R,S;
+ printf("Please enter the value for supply voltage-\n");
+ scanf("%f",&S);
+ printf("Please enter the value for LED voltage-\n");
+ scanf("%f",&V);
+ printf("Please enter the value of the current in mA-\n");
+ scanf("%f",&I);
+ R=(S-V)/I *1000;
+ printf("%f ohms,%f mA\n",R,I);
+ if(R>1000)
+   printf("Needs more than 1000ohms\n");
+return 0;
+
+
+}
