@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(void)
+{
+    int number1,number2,number3;
+    printf("Please enter the first number:\n");
+    scanf("%i",&number1);
+    printf("Please enter the second number:\n");
+    scanf("%i",&number2);
+    printf("Please enter the third number: \n");
+    scanf("%i",&number3);
+    
+    
+
+}
