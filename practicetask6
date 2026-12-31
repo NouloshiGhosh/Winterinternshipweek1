@@ -1,0 +1,24 @@
+#include<stdio.h>
+int main(void)
+{
+    float sensorreading,Celcius,roomtemperature;
+    printf("Please enter a sensor reading in volts:");
+   scanf("%f",&sensorreading) ;
+   Celcius=sensorreading*100;
+   if(Celcius<0)
+      printf("Check the wiring.\n");
+   if(Celcius>1023)
+      printf("Check the wiring.\n");
+
+    printf("Please enter a room tempraure:");
+    scanf("%f",&Celcius);
+    if(Celcius<=25)
+       printf("OFF\n");
+    if(Celcius>=25&&Celcius<=30)
+       printf("LOW\n");
+    if(Celcius>30)
+       printf("HIGH\n");
+    return 0;
+    
+    
+}
