@@ -1,8 +1,27 @@
 #include<stdio.h>
 int main(void)
 {
-    int led8,led4,led2,led1;
+    int led8,led4,led2,led1,num;
     printf("Enter any number from 0 to 15:");
+    scanf("%i",&num);
+    
+    led8=num/8;
+    num=num%8;
+
+    led4=num/4;
+    num=num%4;
+
+    led2=num/2;
+    num=num%2;
+
+    led1=num/1;
+    num=num%1;
+    
+    printf("%i%i%i%i",led1,led2,led4,led8);
+    return 0;
+
+
+
     
 
 }
